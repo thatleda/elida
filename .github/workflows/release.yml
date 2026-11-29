@@ -72,7 +72,7 @@ jobs:
         uses: actions/upload-pages-artifact@v5.0.0
       - name: Deploy to GitHub Pages
         if: always()
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+        uses: actions/deploy-pages@v5.0.1
         id: deployment
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
