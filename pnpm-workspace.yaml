@@ -34,7 +34,7 @@ catalog:
   groq: 6.25.0
   happy-dom: 21.0.4
   lighthouse: 13.6.0
-  msw: 3.0.7
+  msw: 3.0.8
   netlify-cli: 27.20.1
   playwright: 1.65.1
   typescript: 6.0.3
