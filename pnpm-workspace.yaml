@@ -20,7 +20,7 @@ catalog:
   '@playwright/test': 1.65.2
   '@portabletext/to-html': 6.0.0
   '@portabletext/types': 4.0.3
-  '@sanity/client': 8.17.0
+  '@sanity/client': 8.18.0
   '@sanity/image-url': 2.2.0
   '@testing-library/dom': 10.4.2
   '@testing-library/jest-dom': 8.0.0
