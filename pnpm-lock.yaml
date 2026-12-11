@@ -247,8 +247,8 @@ catalogs:
       specifier: 3.0.10
       version: 3.0.10
     netlify-cli:
-      specifier: 27.23.1
-      version: 27.23.1
+      specifier: 27.25.0
+      version: 27.25.0
     playwright:
       specifier: 1.65.2
       version: 1.65.2
@@ -335,7 +335,7 @@ importers:
         version: 3.0.10(@types/node@26.6.11)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.1)(yaml@2.9.1))
       netlify-cli:
         specifier: 'catalog:'
-        version: 27.23.1(@types/node@26.6.11)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@11.0.0)))
+        version: 27.25.0(@types/node@26.6.11)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@11.0.0)))
       playwright:
         specifier: 'catalog:'
         version: 1.65.2
@@ -5306,8 +5306,8 @@ packages:
     resolution: {integrity: sha512-DLMUFnyCrRAncRJhDC2yNbSTcpEukp+nczID/na3XdIHQFokPveK69xel642cQHgUGszctsOSeCePqPpY25W6Q==}
     engines: {node: '>= 10'}
 
-  netlify-cli@27.23.1:
-    resolution: {integrity: sha512-w2Dhd4j5G6xvOqVUCUAl4fJikj8Iy8vx0rM9zqMlLej9jqgvSumBETkrJYhasnhX5V//fxjACijeIRyLUHtZKg==}
+  netlify-cli@27.25.0:
+    resolution: {integrity: sha512-q0sYY52mkETnUt51rVs+R6aaBOpvAD2Ends4qyXuxv3Q3W1/kOzcl2WcS+6TxIZzD05p4aCN8PHqVkqJuGrP1w==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
@@ -12806,7 +12806,7 @@ snapshots:
 
   neotraverse@1.0.2: {}
 
-  netlify-cli@27.23.1(@types/node@26.6.11)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@11.0.0))):
+  netlify-cli@27.25.0(@types/node@26.6.11)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@11.0.0))):
     dependencies:
       '@fastify/static': 10.1.12
       '@inquirer/prompts': 8.8.1(@types/node@26.6.11)
