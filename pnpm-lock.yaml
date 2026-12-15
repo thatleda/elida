@@ -235,8 +235,8 @@ catalogs:
       specifier: 7.16.3
       version: 7.16.3
     groq:
-      specifier: 6.28.1
-      version: 6.28.1
+      specifier: 6.28.2
+      version: 6.28.2
     happy-dom:
       specifier: 21.0.4
       version: 21.0.4
@@ -286,7 +286,7 @@ importers:
         version: 7.5.1(@netlify/blobs@11.1.12(supports-color@11.0.0))(@types/node@26.6.11)(@typescript-eslint/types@8.74.0)(esbuild@0.28.1)(yaml@2.9.1)
       groq:
         specifier: 'catalog:'
-        version: 6.28.1
+        version: 6.28.2
       vue:
         specifier: 'catalog:'
         version: 3.5.47(typescript@6.0.3)
@@ -4447,8 +4447,8 @@ packages:
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
 
-  groq@6.28.1:
-    resolution: {integrity: sha512-DLODz94pYBxSy4aX/k7+mnxftUaebcg8XZAtjBGfV1qfr4LvNSAynnMx0P7orZ27+akwNLO2Afnyu5FRGoiYgw==}
+  groq@6.28.2:
+    resolution: {integrity: sha512-7LTclzVCCL7BsnN4p5b0YuoXKrm8ACBHSNqMJ96jJ9Kd9ONjS/OB6XnNGCZ3p4hUNeRImbSpWhwMfll1pyfvhQ==}
     engines: {node: '>=22.12'}
 
   h3@1.15.11:
@@ -11998,7 +11998,7 @@ snapshots:
 
   graceful-fs@4.2.12: {}
 
-  groq@6.28.1: {}
+  groq@6.28.2: {}
 
   h3@1.15.11:
     dependencies:
