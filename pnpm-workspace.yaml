@@ -17,7 +17,7 @@ catalog:
   '@antfu/eslint-config': 10.0.0
   '@astrojs/check': 0.9.12
   '@astrojs/vue': 7.1.7
-  '@playwright/test': 1.66.0
+  '@playwright/test': 1.66.1
   '@portabletext/to-html': 6.0.0
   '@portabletext/types': 4.0.3
   '@sanity/client': 8.18.0
@@ -36,7 +36,7 @@ catalog:
   lighthouse: 13.8.0
   msw: 3.0.13
   netlify-cli: 27.29.0
-  playwright: 1.66.0
+  playwright: 1.66.1
   typescript: 6.0.3
   vitest: 5.1.2
   vue: 3.5.48
