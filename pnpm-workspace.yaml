@@ -33,7 +33,7 @@ catalog:
   eslint-plugin-testing-library: 7.16.3
   groq: 7.1.0
   happy-dom: 21.0.4
-  lighthouse: 13.8.0
+  lighthouse: 13.9.1
   msw: 3.0.13
   netlify-cli: 27.29.0
   playwright: 1.66.0
