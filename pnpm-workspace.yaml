@@ -47,3 +47,6 @@ allowBuilds:
   netlify-cli: true
   sharp: true
   unix-dgram: true
+
+overrides:
+  domutils: ">=4.1.0"
