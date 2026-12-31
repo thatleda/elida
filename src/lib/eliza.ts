@@ -426,8 +426,7 @@ export function matchResponse(
   const normalized = input.toLowerCase()
 
   const topic = topics.find(candidate =>
-    candidate.keywords[lang].some(keyword => containsKeyword(normalized, keyword)),
-  )
+    candidate.keywords[lang].some(keyword => containsKeyword(normalized, keyword)))
 
   const pool = topic ? topic.responses[lang] : fallbacks[lang]
   return pool[Math.floor(rng() * pool.length)]

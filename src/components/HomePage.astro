@@ -32,8 +32,7 @@ const contactEmail = 'leda@sent.com'
 
 const beats
   = adventure?.beats?.map(beat =>
-    renderBlocks(beat.content, { images: false }),
-  ) ?? [];
+    renderBlocks(beat.content, { images: false })) ?? [];
 ---
 
 <Base lang={lang} title={title} description={description}>
