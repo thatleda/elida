@@ -49,8 +49,8 @@ allowBuilds:
   unix-dgram: true
 
 overrides:
-  domutils: '>=4.1.0'
-  tar: '>=8.0.3'
-  glob: '>=14.0.8'
-  minimatch: '>=11.0.25'
-  katex: '>=0.18.2'
+  domutils: '4.2.0'
+  tar: '8.2.5'
+  glob: '15.0.21'
+  minimatch: '11.0.33'
+  katex: '0.19.8'
